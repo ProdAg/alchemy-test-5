@@ -1,0 +1,13 @@
+@import '../../styles/mixins/typography';
+
+.componentName {
+  @include sb-basic-text;
+  font-family: var(--sb-title-font-family);
+  font-size: var(--sb-h1-font-size);
+  line-height: 48px;
+  font-weight: 700;
+  letter-spacing: -0.24px;
+  text-align: left;
+  color: var(--sb-primary-text-color);
+  margin: 0;
+}

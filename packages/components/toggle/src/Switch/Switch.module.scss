@@ -1,0 +1,5 @@
+@import "~@vibe/style/dist/mixins";
+
+.hidden-switch { /* stylelint-disable-line selector-class-pattern */
+  @include hidden-element();
+}

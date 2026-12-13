@@ -1,0 +1,9 @@
+.bannerText {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.marginLeft {
+  margin-inline-start: var(--space-8);
+}

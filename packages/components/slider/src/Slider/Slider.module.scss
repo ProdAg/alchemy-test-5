@@ -1,0 +1,17 @@
+.slider {
+  align-items: center;
+  display: flex;
+  max-width: 500px;
+  min-width: 200px;
+  width: 100%;
+}
+
+.valueShown {
+  &.positionTop {
+    margin-top: 10px;
+  }
+
+  &.positionBottom {
+    margin-bottom: 10px;
+  }
+}

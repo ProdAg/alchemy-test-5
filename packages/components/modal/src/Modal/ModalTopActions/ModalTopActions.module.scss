@@ -1,0 +1,7 @@
+.actions {
+  display: flex;
+  align-items: center;
+  position: absolute;
+  inset-inline-end: var(--top-actions-margin-inline);
+  top: var(--top-actions-margin-block);
+}

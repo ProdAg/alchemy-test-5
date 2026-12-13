@@ -1,0 +1,25 @@
+{
+  "version": "0.0.0",
+  "private": true,
+  "description": "Vibe monorepo",
+  "scripts": {
+    "build": "lerna run build",
+    "build:package": "sh scripts/build-dependencies.sh",
+    "lint": "lerna run lint",
+    "test": "lerna run test",
+    "storybook": "lerna run storybook --parallel --stream",
+    "postinstall": "lerna run build --scope={vibe-storybook-components,@vibe/shared,@vibe/icons,@vibe/hooks}"
+  },
+  "devDependencies": {
+    "@size-limit/preset-small-lib": "^11.2.0",
+    "bytes": "^3.1.2",
+    "lerna": "^9.0.7",
+    "size-limit": "^11.2.0",
+    "typescript": "^5.9.3"
+  },
+  "workspaces": [
+    "packages/*",
+    "packages/components/*"
+  ],
+  "dependencies": {}
+}

@@ -1,0 +1,12 @@
+.avatarGroupContainer {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  position: relative;
+  padding: 0;
+  margin: 0;
+}
+
+.avatarContainer {
+  margin-inline-start: calc(-1 * var(--space-8));
+}

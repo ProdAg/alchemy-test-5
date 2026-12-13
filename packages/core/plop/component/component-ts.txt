@@ -1,0 +1,30 @@
+import React, { forwardRef, useRef, ForwardedRef } from "react";
+import cx from "classnames";
+import useMergeRef from "../../hooks/useMergeRef";
+import { getTestId } from "../../tests/test-ids-utils";
+import { ComponentDefaultTestId } from "../../tests/constants";
+import styles from "./{{properCase componentName}}.module.scss";
+import { {{properCase componentName}}Props } from "./{{properCase componentName}}.types";
+
+const {{properCase componentName}} = forwardRef(
+  (
+    { className, id, "data-testid": dataTestId, customProp = "defaultValue" }: {{properCase componentName}}Props,
+    ref: ForwardedRef<HTMLDivElement>
+  ) => {
+    const componentRef = useRef(null);
+    const mergedRef = useMergeRef(ref, componentRef);
+
+    return (
+      <div
+        ref={mergedRef}
+        className={cx(styles.{{camelCase componentName}}, className)}
+        id={id}
+        data-testid={dataTestId || getTestId(ComponentDefaultTestId.{{constantCase componentName}}, id)}
+      >
+        My awesome component with customProp = {customProp}
+      </div>
+    );
+  }
+);
+
+export default {{properCase componentName}};

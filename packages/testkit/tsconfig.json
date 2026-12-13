@@ -1,0 +1,20 @@
+
+{
+  "compilerOptions": {
+    "lib": ["ESNext"],
+    "target": "es6",
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "strict": true,
+    "skipLibCheck": true,
+    "noImplicitAny": true,
+    "outDir": "dist",
+    "baseUrl": ".",
+    "allowSyntheticDefaultImports": true,
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true
+  },
+  "include": ["./**/*.ts"],
+  "exclude": ["__tests__", "./playwright.config.ts", "node_modules", "dist"]
+}

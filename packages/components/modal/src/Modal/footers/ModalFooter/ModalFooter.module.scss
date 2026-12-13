@@ -1,0 +1,12 @@
+.primary {
+  order: 2;
+
+  &:only-child {
+    margin-inline-start: auto;
+  }
+}
+
+.secondary {
+  order: 1;
+  margin-inline-start: auto;
+}

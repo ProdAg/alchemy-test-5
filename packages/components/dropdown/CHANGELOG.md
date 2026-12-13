@@ -1,0 +1,137 @@
+# Change Log
+
+All notable changes to this project will be documented in this file.
+See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
+
+## [4.2.6](https://github.com/mondaycom/vibe/compare/@vibe/dropdown@4.2.5...@vibe/dropdown@4.2.6) (2026-12-08)
+
+**Note:** Version bump only for package @vibe/dropdown
+
+
+
+
+
+## [4.2.5](https://github.com/mondaycom/vibe/compare/@vibe/dropdown@4.2.4...@vibe/dropdown@4.2.5) (2026-12-08)
+
+**Note:** Version bump only for package @vibe/dropdown
+
+
+
+
+
+## [4.2.4](https://github.com/mondaycom/vibe/compare/@vibe/dropdown@4.2.3...@vibe/dropdown@4.2.4) (2026-12-07)
+
+**Note:** Version bump only for package @vibe/dropdown
+
+
+
+
+
+## [4.2.3](https://github.com/mondaycom/vibe/compare/@vibe/dropdown@4.2.2...@vibe/dropdown@4.2.3) (2026-11-25)
+
+**Note:** Version bump only for package @vibe/dropdown
+
+
+
+
+
+## [4.2.2](https://github.com/mondaycom/vibe/compare/@vibe/dropdown@4.2.1...@vibe/dropdown@4.2.2) (2026-11-23)
+
+**Note:** Version bump only for package @vibe/dropdown
+
+
+
+
+
+## [4.2.1](https://github.com/mondaycom/vibe/compare/@vibe/dropdown@4.2.0...@vibe/dropdown@4.2.1) (2026-10-19)
+
+**Note:** Version bump only for package @vibe/dropdown
+
+
+
+
+
+# [4.2.0](https://github.com/mondaycom/vibe/compare/@vibe/dropdown@4.1.3...@vibe/dropdown@4.2.0) (2026-10-18)
+
+
+### Features
+
+* **Dropdown:** add lazy prop to defer mounting the interactive dropdown ([#3532](https://github.com/mondaycom/vibe/issues/3532)) ([aac8d6e](https://github.com/mondaycom/vibe/commit/aac8d6ecfb66b7c59c2af6f623be4a2048d96700))
+
+
+
+
+
+## [4.1.3](https://github.com/mondaycom/vibe/compare/@vibe/dropdown@4.1.2...@vibe/dropdown@4.1.3) (2026-10-12)
+
+
+### Bug Fixes
+
+* **Dropdown:** truncate long chips in multiline multi-select ([#3540](https://github.com/mondaycom/vibe/issues/3540)) ([39badb1](https://github.com/mondaycom/vibe/commit/39badb15b3648f7133bce27b3765325ee1b87659))
+
+
+
+
+
+## [4.1.2](https://github.com/mondaycom/vibe/compare/@vibe/dropdown@4.1.1...@vibe/dropdown@4.1.2) (2026-10-08)
+
+**Note:** Version bump only for package @vibe/dropdown
+
+
+
+
+
+## [4.1.1](https://github.com/mondaycom/vibe/compare/@vibe/dropdown@4.1.0...@vibe/dropdown@4.1.1) (2026-10-06)
+
+**Note:** Version bump only for package @vibe/dropdown
+
+
+
+
+
+# [4.1.0](https://github.com/mondaycom/vibe/compare/@vibe/dropdown@4.0.5...@vibe/dropdown@4.1.0) (2026-09-24)
+
+
+### Features
+
+* **Dropdown:** add per-option removable flag for non-removable chips ([#3519](https://github.com/mondaycom/vibe/issues/3519)) ([5498bd5](https://github.com/mondaycom/vibe/commit/5498bd539ba47bc6f3264322ffa19ee97e5443ce))
+
+
+
+
+
+## [4.0.5](https://github.com/mondaycom/vibe/compare/@vibe/dropdown@4.0.4...@vibe/dropdown@4.0.5) (2026-09-08)
+
+**Note:** Version bump only for package @vibe/dropdown
+
+
+
+
+
+## [4.0.4](https://github.com/mondaycom/vibe/compare/@vibe/dropdown@4.0.3...@vibe/dropdown@4.0.4) (2026-09-08)
+
+**Note:** Version bump only for package @vibe/dropdown
+
+
+
+
+
+## [4.0.3](https://github.com/mondaycom/vibe/compare/@vibe/dropdown@4.0.2...@vibe/dropdown@4.0.3) (2026-09-01)
+
+**Note:** Version bump only for package @vibe/dropdown
+
+
+
+
+
+## [4.0.2](https://github.com/mondaycom/vibe/compare/@vibe/dropdown@4.0.1...@vibe/dropdown@4.0.2) (2026-09-01)
+
+**Note:** Version bump only for package @vibe/dropdown
+
+
+
+
+
+## 4.0.1 (2026-08-30)
+
+**Note:** Version bump only for package @vibe/dropdown
