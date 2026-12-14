@@ -6,8 +6,8 @@ The icon library of vibe-repo-test-5. It is one package in this repository, and 
 
 Clone the repository, then install dependencies from the repository root. The install step also runs the root `postinstall` script, which builds several packages, including this one.
 
-    git clone https://github.com/ProdAg/alchemy-test-4
-    cd alchemy-test-4
+    git clone https://github.com/ProdAg/alchemy-test-5
+    cd alchemy-test-5
     npm install
 
 ## Build and test

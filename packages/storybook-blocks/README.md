@@ -6,8 +6,8 @@ A collection of Storybook components for vibe-repo-test-5. This package is part 
 
 Clone the repository, then install dependencies from the repository root:
 
-    git clone https://github.com/ProdAg/alchemy-test-4
-    cd alchemy-test-4
+    git clone https://github.com/ProdAg/alchemy-test-5
+    cd alchemy-test-5
     npm install
 
 The root `postinstall` script runs after installation and builds several packages, including this one.

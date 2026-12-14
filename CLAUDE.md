@@ -10,7 +10,7 @@ vibe-repo-test-5 is a design system kept in one repository with several workspac
 
 | Path | What it holds |
 | --- | --- |
-| `packages/core` | The main package of UI resources for application development |
+| `packages/core` | UI resources for application development |
 | `packages/components/` | Separate packages for individual components and component groups |
 | `packages/base` | Base components |
 | `packages/style` | CSS foundations, including colour generation and style compilation |
@@ -29,7 +29,7 @@ vibe-repo-test-5 is a design system kept in one repository with several workspac
 
 Clone the repository, then install and build from its root:
 
-    git clone https://github.com/ProdAg/alchemy-test-4 vibe-repo-test-5
+    git clone https://github.com/ProdAg/alchemy-test-5 vibe-repo-test-5
     cd vibe-repo-test-5
     npm install
     npm run build

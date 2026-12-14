@@ -7,6 +7,6 @@ The component library migration tool for vibe-repo-test-5. It is one package in 
 Clone the repository, then install dependencies from the repository root:
 
 ```bash
-git clone https://github.com/ProdAg/alchemy-test-4
-cd alchemy-test-4
+git clone https://github.com/ProdAg/alchemy-test-5
+cd alchemy-test-5
 npm install

@@ -6,8 +6,8 @@ This package is the end-to-end testing toolkit of vibe-repo-test-5. It is part o
 
 Clone the repository and install its dependencies from the repository root:
 
-    git clone https://github.com/ProdAg/alchemy-test-4
-    cd alchemy-test-4
+    git clone https://github.com/ProdAg/alchemy-test-5
+    cd alchemy-test-5
     npm install
 
 ## Build
@@ -39,7 +39,7 @@ Run the `test:changed` script:
 
 ## Other scripts
 
-Start the server:
+Run the `start-server` script:
 
     npm run start-server --workspace packages/testkit
 

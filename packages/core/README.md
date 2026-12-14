@@ -7,13 +7,13 @@ This package holds UI resources for application development in React.js. It is p
 Clone the repository, then install and build from its root:
 
 ~~~sh
-git clone https://github.com/ProdAg/alchemy-test-4
-cd alchemy-test-4
+git clone https://github.com/ProdAg/alchemy-test-5
+cd alchemy-test-5
 npm install
 npm run build
 ~~~
 
-The root `build` script builds the packages in the repository.
+The root `build` script runs the build across the packages in the repository.
 
 ## Build and test this package
 

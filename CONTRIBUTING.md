@@ -6,11 +6,11 @@ This guide covers setting up the repository, running its checks and tests, and s
 
 Clone the repository and install the dependencies from its root:
 
-    git clone https://github.com/ProdAg/alchemy-test-4 vibe-repo-test-5
+    git clone https://github.com/ProdAg/alchemy-test-5 vibe-repo-test-5
     cd vibe-repo-test-5
     yarn install
 
-Installing also runs the `postinstall` script, which builds some of the shared packages.
+Installing also runs the `postinstall` script, which builds some of the packages.
 
 Then build the packages:
 
@@ -25,12 +25,12 @@ The repository is a workspace with its packages under `packages/`. These include
 - `packages/base`: base components
 - `packages/style`: CSS foundations
 - `packages/icons`: the icon library
-- `packages/hooks`: hooks
+- `packages/hooks`: React hooks
 - `packages/shared`: shared utilities
 - `packages/docs`: documentation
 - `packages/testkit`: end-to-end testing toolkit
 
-The `scripts/` folder holds scripts used by the repository.
+The `scripts/` folder is at the repository root, next to `packages/`.
 
 ## Scripts
 

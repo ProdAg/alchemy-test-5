@@ -7,8 +7,8 @@ This package is the MCP server for interacting with the vibe-repo-test-5 ecosyst
 Clone the repository and install its dependencies from the repository root:
 
 ~~~sh
-git clone https://github.com/ProdAg/alchemy-test-4
-cd alchemy-test-4
+git clone https://github.com/ProdAg/alchemy-test-5
+cd alchemy-test-5
 npm install
 ~~~
 

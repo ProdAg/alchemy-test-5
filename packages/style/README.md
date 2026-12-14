@@ -8,7 +8,7 @@ This package is part of the vibe-repo-test-5 repository and lives in `packages/s
 
 Clone the repository, then install and build from the repository root:
 
-    git clone https://github.com/ProdAg/alchemy-test-4 vibe-repo-test-5
+    git clone https://github.com/ProdAg/alchemy-test-5 vibe-repo-test-5
     cd vibe-repo-test-5
     npm install
     npm run build
