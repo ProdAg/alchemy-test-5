@@ -305,7 +305,7 @@ $disabled-on-primary-color-opacity: 0.5;
 .kindSecondary.colorPrimary:hover:not(.colorPrimaryActive),
 .kindSecondary.colorPrimary:focus:not(.colorPrimaryActive) {
   border-radius: var(--border-radius-8);
-  background: var(--primary-selected-color);
+  background: var(--ui-border-color);
 }
 
 .kindSecondary.colorBrand:hover:not(.colorBrandActive),
